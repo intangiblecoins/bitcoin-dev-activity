@@ -1,0 +1,16 @@
+group,people,also_in_bitcoin_core,commits,commits_by_core_people
+Wallets and Signers,1290,151,94851,27419
+Lightning,1060,182,64433,28038
+Libraries,1019,195,30307,16902
+Servers and Infrastructure,922,110,40717,10883
+Websites and Docs,856,199,16851,8222
+Specifications,522,192,3521,2434
+Other Node Implementations,497,74,29775,7493
+Other,455,36,18756,2009
+Sidechains and Layer 2,446,65,22349,1803
+Mining,318,39,16565,4573
+Core Libraries,173,95,2734,2548
+Core Derivatives,154,116,2224,2087
+Core Tooling,114,70,2119,2008
+Release Attestations,113,84,5414,5285
+Bitcoin Core,20,10,1399,737

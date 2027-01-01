@@ -1,0 +1,253 @@
+repo,year,verdict,count,people
+bitcoin/bitcoin,2011,ACK,138,8
+bitcoin/bitcoin,2011,NACK,13,4
+bitcoin/bitcoin,2012,ACK,833,14
+bitcoin/bitcoin,2012,NACK,47,6
+bitcoin/bitcoin,2012,re-ACK,1,1
+bitcoin/bitcoin,2013,ACK,725,21
+bitcoin/bitcoin,2013,NACK,41,8
+bitcoin/bitcoin,2013,re-ACK,3,1
+bitcoin/bitcoin,2014,ACK,1310,42
+bitcoin/bitcoin,2014,Code Review ACK,7,2
+bitcoin/bitcoin,2014,Concept ACK,24,7
+bitcoin/bitcoin,2014,NACK,101,21
+bitcoin/bitcoin,2014,re-ACK,7,5
+bitcoin/bitcoin,2014,tACK,83,9
+bitcoin/bitcoin,2014,utACK,236,16
+bitcoin/bitcoin,2015,ACK,1136,46
+bitcoin/bitcoin,2015,Code Review ACK,36,6
+bitcoin/bitcoin,2015,Concept ACK,353,36
+bitcoin/bitcoin,2015,Concept NACK,4,2
+bitcoin/bitcoin,2015,NACK,162,40
+bitcoin/bitcoin,2015,re-ACK,38,12
+bitcoin/bitcoin,2015,tACK,208,32
+bitcoin/bitcoin,2015,utACK,956,39
+bitcoin/bitcoin,2016,ACK,985,69
+bitcoin/bitcoin,2016,Code Review ACK,45,10
+bitcoin/bitcoin,2016,Concept ACK,659,39
+bitcoin/bitcoin,2016,Concept NACK,12,8
+bitcoin/bitcoin,2016,NACK,96,35
+bitcoin/bitcoin,2016,re-ACK,34,10
+bitcoin/bitcoin,2016,tACK,255,34
+bitcoin/bitcoin,2016,utACK,1901,51
+bitcoin/bitcoin,2017,ACK,838,60
+bitcoin/bitcoin,2017,Code Review ACK,10,5
+bitcoin/bitcoin,2017,Concept ACK,816,55
+bitcoin/bitcoin,2017,Concept NACK,25,14
+bitcoin/bitcoin,2017,NACK,132,37
+bitcoin/bitcoin,2017,re-ACK,62,14
+bitcoin/bitcoin,2017,tACK,323,34
+bitcoin/bitcoin,2017,utACK,3215,53
+bitcoin/bitcoin,2018,ACK,554,65
+bitcoin/bitcoin,2018,Code Review ACK,6,3
+bitcoin/bitcoin,2018,Concept ACK,1060,49
+bitcoin/bitcoin,2018,Concept NACK,20,10
+bitcoin/bitcoin,2018,NACK,146,30
+bitcoin/bitcoin,2018,re-ACK,57,19
+bitcoin/bitcoin,2018,tACK,454,47
+bitcoin/bitcoin,2018,utACK,3772,79
+bitcoin/bitcoin,2019,ACK,1826,71
+bitcoin/bitcoin,2019,Code Review ACK,287,21
+bitcoin/bitcoin,2019,Concept ACK,1605,69
+bitcoin/bitcoin,2019,Concept NACK,57,17
+bitcoin/bitcoin,2019,NACK,121,29
+bitcoin/bitcoin,2019,re-ACK,105,23
+bitcoin/bitcoin,2019,tACK,315,43
+bitcoin/bitcoin,2019,utACK,1656,63
+bitcoin/bitcoin,2020,ACK,2991,100
+bitcoin/bitcoin,2020,Code Review ACK,1021,42
+bitcoin/bitcoin,2020,Concept ACK,2254,94
+bitcoin/bitcoin,2020,Concept NACK,80,32
+bitcoin/bitcoin,2020,NACK,79,29
+bitcoin/bitcoin,2020,re-ACK,494,48
+bitcoin/bitcoin,2020,tACK,333,61
+bitcoin/bitcoin,2020,utACK,662,47
+bitcoin/bitcoin,2021,ACK,2602,115
+bitcoin/bitcoin,2021,Code Review ACK,1066,58
+bitcoin/bitcoin,2021,Concept ACK,2043,114
+bitcoin/bitcoin,2021,Concept NACK,65,23
+bitcoin/bitcoin,2021,NACK,76,30
+bitcoin/bitcoin,2021,re-ACK,501,55
+bitcoin/bitcoin,2021,tACK,491,78
+bitcoin/bitcoin,2021,utACK,481,59
+bitcoin/bitcoin,2022,ACK,2438,123
+bitcoin/bitcoin,2022,Code Review ACK,810,52
+bitcoin/bitcoin,2022,Concept ACK,1609,110
+bitcoin/bitcoin,2022,Concept NACK,72,25
+bitcoin/bitcoin,2022,NACK,156,77
+bitcoin/bitcoin,2022,re-ACK,396,50
+bitcoin/bitcoin,2022,tACK,297,56
+bitcoin/bitcoin,2022,utACK,260,41
+bitcoin/bitcoin,2023,ACK,2472,95
+bitcoin/bitcoin,2023,Code Review ACK,458,45
+bitcoin/bitcoin,2023,Concept ACK,1345,116
+bitcoin/bitcoin,2023,Concept NACK,89,46
+bitcoin/bitcoin,2023,NACK,66,36
+bitcoin/bitcoin,2023,re-ACK,416,42
+bitcoin/bitcoin,2023,tACK,160,40
+bitcoin/bitcoin,2023,utACK,280,50
+bitcoin/bitcoin,2024,ACK,2987,105
+bitcoin/bitcoin,2024,Code Review ACK,684,48
+bitcoin/bitcoin,2024,Concept ACK,1243,108
+bitcoin/bitcoin,2024,Concept NACK,76,34
+bitcoin/bitcoin,2024,NACK,47,24
+bitcoin/bitcoin,2024,re-ACK,565,56
+bitcoin/bitcoin,2024,tACK,382,62
+bitcoin/bitcoin,2024,utACK,449,50
+bitcoin/bitcoin,2025,ACK,3023,118
+bitcoin/bitcoin,2025,Code Review ACK,767,54
+bitcoin/bitcoin,2025,Concept ACK,1361,145
+bitcoin/bitcoin,2025,Concept NACK,164,94
+bitcoin/bitcoin,2025,NACK,84,44
+bitcoin/bitcoin,2025,re-ACK,742,64
+bitcoin/bitcoin,2025,tACK,309,66
+bitcoin/bitcoin,2025,utACK,344,62
+bitcoin/bitcoin,2026,ACK,4375,139
+bitcoin/bitcoin,2026,Code Review ACK,631,46
+bitcoin/bitcoin,2026,Concept ACK,1956,137
+bitcoin/bitcoin,2026,Concept NACK,105,38
+bitcoin/bitcoin,2026,NACK,66,26
+bitcoin/bitcoin,2026,re-ACK,837,82
+bitcoin/bitcoin,2026,tACK,617,121
+bitcoin/bitcoin,2026,utACK,228,42
+bitcoin/bips,2013,ACK,1,1
+bitcoin/bips,2014,ACK,55,13
+bitcoin/bips,2014,NACK,7,5
+bitcoin/bips,2015,ACK,75,25
+bitcoin/bips,2015,Concept ACK,1,1
+bitcoin/bips,2015,NACK,8,7
+bitcoin/bips,2015,utACK,2,2
+bitcoin/bips,2016,ACK,176,37
+bitcoin/bips,2016,Concept ACK,3,3
+bitcoin/bips,2016,NACK,15,9
+bitcoin/bips,2016,tACK,2,1
+bitcoin/bips,2016,utACK,6,4
+bitcoin/bips,2017,ACK,59,31
+bitcoin/bips,2017,Concept ACK,2,2
+bitcoin/bips,2017,NACK,9,7
+bitcoin/bips,2017,re-ACK,1,1
+bitcoin/bips,2018,ACK,60,34
+bitcoin/bips,2018,Concept ACK,3,3
+bitcoin/bips,2018,NACK,11,9
+bitcoin/bips,2018,utACK,1,1
+bitcoin/bips,2019,ACK,37,15
+bitcoin/bips,2019,Concept ACK,2,2
+bitcoin/bips,2019,Concept NACK,1,1
+bitcoin/bips,2019,NACK,2,2
+bitcoin/bips,2020,ACK,117,35
+bitcoin/bips,2020,Concept ACK,8,5
+bitcoin/bips,2020,NACK,11,7
+bitcoin/bips,2020,re-ACK,4,3
+bitcoin/bips,2020,tACK,1,1
+bitcoin/bips,2021,ACK,174,54
+bitcoin/bips,2021,Concept ACK,14,9
+bitcoin/bips,2021,Concept NACK,3,1
+bitcoin/bips,2021,NACK,20,13
+bitcoin/bips,2021,re-ACK,3,2
+bitcoin/bips,2021,utACK,2,1
+bitcoin/bips,2022,ACK,65,25
+bitcoin/bips,2022,Concept ACK,3,3
+bitcoin/bips,2022,Concept NACK,1,1
+bitcoin/bips,2022,NACK,3,2
+bitcoin/bips,2022,tACK,1,1
+bitcoin/bips,2022,utACK,1,1
+bitcoin/bips,2023,ACK,57,24
+bitcoin/bips,2023,Concept ACK,8,7
+bitcoin/bips,2023,NACK,17,17
+bitcoin/bips,2023,re-ACK,2,2
+bitcoin/bips,2023,utACK,1,1
+bitcoin/bips,2024,ACK,253,58
+bitcoin/bips,2024,Concept ACK,18,8
+bitcoin/bips,2024,NACK,18,12
+bitcoin/bips,2024,re-ACK,2,2
+bitcoin/bips,2024,tACK,4,2
+bitcoin/bips,2024,utACK,5,3
+bitcoin/bips,2025,ACK,224,46
+bitcoin/bips,2025,Concept ACK,19,15
+bitcoin/bips,2025,Concept NACK,1,1
+bitcoin/bips,2025,NACK,13,10
+bitcoin/bips,2025,re-ACK,2,2
+bitcoin/bips,2025,tACK,1,1
+bitcoin/bips,2025,utACK,3,2
+bitcoin/bips,2026,ACK,282,59
+bitcoin/bips,2026,Code Review ACK,3,3
+bitcoin/bips,2026,Concept ACK,72,27
+bitcoin/bips,2026,Concept NACK,7,6
+bitcoin/bips,2026,NACK,18,14
+bitcoin/bips,2026,re-ACK,11,6
+bitcoin/bips,2026,tACK,36,15
+bitcoin/bips,2026,utACK,8,6
+bitcoin-core/secp256k1,2014,ACK,63,5
+bitcoin-core/secp256k1,2014,tACK,1,1
+bitcoin-core/secp256k1,2014,utACK,5,4
+bitcoin-core/secp256k1,2015,ACK,87,10
+bitcoin-core/secp256k1,2015,Concept ACK,8,5
+bitcoin-core/secp256k1,2015,tACK,15,5
+bitcoin-core/secp256k1,2015,utACK,16,6
+bitcoin-core/secp256k1,2016,ACK,20,4
+bitcoin-core/secp256k1,2016,Concept ACK,1,1
+bitcoin-core/secp256k1,2016,NACK,2,2
+bitcoin-core/secp256k1,2016,tACK,1,1
+bitcoin-core/secp256k1,2016,utACK,13,3
+bitcoin-core/secp256k1,2017,ACK,16,4
+bitcoin-core/secp256k1,2017,Concept ACK,4,3
+bitcoin-core/secp256k1,2017,NACK,1,1
+bitcoin-core/secp256k1,2017,tACK,3,1
+bitcoin-core/secp256k1,2017,utACK,19,5
+bitcoin-core/secp256k1,2018,ACK,25,5
+bitcoin-core/secp256k1,2018,Concept ACK,2,1
+bitcoin-core/secp256k1,2018,tACK,3,2
+bitcoin-core/secp256k1,2018,utACK,12,3
+bitcoin-core/secp256k1,2019,ACK,91,7
+bitcoin-core/secp256k1,2019,Code Review ACK,2,1
+bitcoin-core/secp256k1,2019,Concept ACK,28,7
+bitcoin-core/secp256k1,2019,NACK,1,1
+bitcoin-core/secp256k1,2019,re-ACK,1,1
+bitcoin-core/secp256k1,2019,utACK,45,12
+bitcoin-core/secp256k1,2020,ACK,181,13
+bitcoin-core/secp256k1,2020,Code Review ACK,2,2
+bitcoin-core/secp256k1,2020,Concept ACK,30,8
+bitcoin-core/secp256k1,2020,re-ACK,4,4
+bitcoin-core/secp256k1,2020,tACK,8,1
+bitcoin-core/secp256k1,2020,utACK,19,6
+bitcoin-core/secp256k1,2021,ACK,199,15
+bitcoin-core/secp256k1,2021,Code Review ACK,8,5
+bitcoin-core/secp256k1,2021,Concept ACK,38,12
+bitcoin-core/secp256k1,2021,re-ACK,5,4
+bitcoin-core/secp256k1,2021,tACK,9,3
+bitcoin-core/secp256k1,2021,utACK,60,10
+bitcoin-core/secp256k1,2022,ACK,105,11
+bitcoin-core/secp256k1,2022,Concept ACK,35,9
+bitcoin-core/secp256k1,2022,re-ACK,2,2
+bitcoin-core/secp256k1,2022,tACK,6,6
+bitcoin-core/secp256k1,2022,utACK,34,6
+bitcoin-core/secp256k1,2023,ACK,319,13
+bitcoin-core/secp256k1,2023,Code Review ACK,3,3
+bitcoin-core/secp256k1,2023,Concept ACK,69,6
+bitcoin-core/secp256k1,2023,Concept NACK,6,3
+bitcoin-core/secp256k1,2023,NACK,1,1
+bitcoin-core/secp256k1,2023,re-ACK,13,4
+bitcoin-core/secp256k1,2023,tACK,5,3
+bitcoin-core/secp256k1,2023,utACK,126,5
+bitcoin-core/secp256k1,2024,ACK,81,10
+bitcoin-core/secp256k1,2024,Code Review ACK,5,3
+bitcoin-core/secp256k1,2024,Concept ACK,37,10
+bitcoin-core/secp256k1,2024,Concept NACK,2,2
+bitcoin-core/secp256k1,2024,re-ACK,14,5
+bitcoin-core/secp256k1,2024,utACK,66,4
+bitcoin-core/secp256k1,2025,ACK,104,15
+bitcoin-core/secp256k1,2025,Code Review ACK,3,1
+bitcoin-core/secp256k1,2025,Concept ACK,42,14
+bitcoin-core/secp256k1,2025,Concept NACK,4,3
+bitcoin-core/secp256k1,2025,NACK,1,1
+bitcoin-core/secp256k1,2025,re-ACK,7,3
+bitcoin-core/secp256k1,2025,tACK,3,2
+bitcoin-core/secp256k1,2025,utACK,57,6
+bitcoin-core/secp256k1,2026,ACK,255,27
+bitcoin-core/secp256k1,2026,Code Review ACK,5,3
+bitcoin-core/secp256k1,2026,Concept ACK,98,14
+bitcoin-core/secp256k1,2026,Concept NACK,4,1
+bitcoin-core/secp256k1,2026,NACK,1,1
+bitcoin-core/secp256k1,2026,re-ACK,38,10
+bitcoin-core/secp256k1,2026,tACK,33,11
+bitcoin-core/secp256k1,2026,utACK,75,5

@@ -1,0 +1,60 @@
+year,layer,bips
+2011,Applications,5
+2011,Consensus (soft fork),1
+2011,Peer Services,1
+2011,Process and Informational,1
+2012,API/RPC,2
+2012,Applications,4
+2012,Consensus (soft fork),5
+2012,Peer Services,5
+2013,Applications,5
+2013,Peer Services,1
+2013,Process and Informational,1
+2014,Applications,3
+2014,Consensus (soft fork),3
+2014,Peer Services,2
+2014,Process and Informational,2
+2015,Applications,11
+2015,Consensus (hard fork),8
+2015,Consensus (soft fork),6
+2015,Peer Services,2
+2015,Process and Informational,4
+2016,API/RPC,1
+2016,Applications,2
+2016,Consensus (hard fork),2
+2016,Consensus (soft fork),5
+2016,Peer Services,5
+2016,Process and Informational,3
+2017,Applications,7
+2017,Consensus (hard fork),1
+2017,Consensus (soft fork),8
+2017,Peer Services,6
+2017,Process and Informational,3
+2018,Applications,4
+2018,Process and Informational,1
+2019,Applications,5
+2019,Consensus (soft fork),1
+2019,Peer Services,3
+2019,Process and Informational,1
+2020,Applications,5
+2020,Consensus (soft fork),3
+2020,Peer Services,2
+2020,Process and Informational,1
+2021,Applications,12
+2021,Consensus (hard fork),1
+2021,Consensus (soft fork),1
+2022,Applications,5
+2022,Peer Services,1
+2022,Process and Informational,1
+2023,Applications,5
+2023,Consensus (soft fork),2
+2024,API/RPC,1
+2024,Applications,9
+2024,Consensus (soft fork),5
+2025,Applications,4
+2025,Consensus (soft fork),4
+2025,Process and Informational,2
+2026,Applications,14
+2026,Consensus (soft fork),7
+2026,Peer Services,3
+2026,Process and Informational,2

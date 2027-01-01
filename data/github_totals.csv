@@ -1,0 +1,4 @@
+repo,prs,merged_prs,open_prs,prs_with_no_author,issues,open_issues
+bitcoin/bitcoin,26175,17441,508,232,9379,412
+bitcoin/bips,2243,1445,74,16,0,0
+bitcoin-core/secp256k1,1410,998,107,5,513,81

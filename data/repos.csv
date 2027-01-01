@@ -1,0 +1,99 @@
+repo,group,depth,fork_of,created,stars,forks,language,archived,license,commits,contributors,first_commit,last_commit,commits_last_year,contributors_last_year,commits_prev_year
+bitcoin/bitcoin,Bitcoin Core,deep,,2010-12-19,92604,39623,C++,false,MIT,34662,1230,2009-08-30,2026-12-29,2926,158,2516
+WalletWasabi/WalletWasabi,Wallets and Signers,wide,,2016-04-03,2649,589,C#,false,MIT,27980,122,2017-04-18,2026-12-22,595,22,223
+trezor/trezor-firmware,Wallets and Signers,wide,,2019-04-10,1902,851,C,false,NOASSERTION,19413,303,2012-11-13,2026-12-30,2973,40,2666
+ElementsProject/lightning,Lightning,wide,,2015-06-13,3104,1064,C,false,NOASSERTION,19195,331,2015-05-26,2026-12-21,1832,67,1540
+spesmilo/electrum,Wallets and Signers,wide,,2012-08-02,8739,3526,Python,false,MIT,18627,409,2011-11-04,2026-12-30,1187,30,1268
+lightningnetwork/lnd,Lightning,wide,,2016-01-16,8237,2332,Go,false,MIT,18543,439,2015-10-27,2026-12-23,1957,38,1688
+bisq-network/bisq,Other,wide,,2014-03-12,5160,1333,Java,false,AGPL-3.0,17072,307,2014-03-12,2026-12-31,2172,23,234
+lightningdevkit/rust-lightning,Lightning,wide,,2018-02-16,1380,491,Rust,false,NOASSERTION,9533,168,2017-12-25,2026-12-29,1363,42,1764
+libbitcoin/libbitcoin-system,Other Node Implementations,wide,,2013-05-15,1396,401,C++,false,NOASSERTION,9163,61,2011-05-19,2026-12-31,1432,12,496
+fedimint/fedimint,Sidechains and Layer 2,wide,,2021-05-19,713,333,Rust,false,MIT,8705,131,2021-01-08,2026-12-31,1411,42,1253
+btcpayserver/btcpayserver,Servers and Infrastructure,wide,,2017-08-18,7997,2089,C#,false,MIT,8691,241,2017-09-13,2026-12-31,944,59,478
+rsksmart/rskj,Sidechains and Layer 2,wide,,2017-05-16,687,287,Java,false,LGPL-3.0,8393,82,2017-05-18,2026-12-16,812,15,839
+mempool/mempool,Servers and Infrastructure,wide,,2019-07-21,2923,1242,TypeScript,false,NOASSERTION,8120,79,2019-07-21,2026-12-29,844,16,593
+raspiblitz/raspiblitz,Servers and Infrastructure,wide,,2018-07-14,2590,555,Python,false,MIT,7740,220,2018-07-14,2026-11-19,25,8,145
+rust-bitcoin/rust-bitcoin,Libraries,wide,,2014-07-18,2706,1087,Rust,false,CC0-1.0,7409,322,2014-07-18,2026-12-27,2246,86,1505
+BlueWallet/BlueWallet,Wallets and Signers,wide,,2018-01-14,3397,1106,TypeScript,false,MIT,7342,137,2018-01-14,2026-12-30,485,32,718
+ckolivas/cgminer,Mining,wide,jgarzik/cpuminer,2011-06-08,3662,1614,C,true,NOASSERTION,6990,94,2011-05-15,2018-12-06,0,0,0
+lnbits/lnbits,Lightning,wide,,2019-12-09,1252,462,Python,false,MIT,6582,155,2019-12-09,2026-12-23,467,45,519
+bitcoinj/bitcoinj,Libraries,wide,,2013-11-19,5247,2553,Java,false,Apache-2.0,5929,144,2011-03-04,2026-11-30,421,4,418
+bitcoin-dot-org/Bitcoin.org,Websites and Docs,deep,,2011-08-31,1799,2146,SCSS,false,MIT,5300,433,2011-08-31,2026-12-31,320,25,96
+lightninglabs/taproot-assets,Lightning,wide,,2022-04-11,530,156,Go,false,MIT,5202,52,2022-04-11,2026-12-22,967,17,1267
+bcoin-org/bcoin,Other Node Implementations,wide,,2014-04-28,3059,804,JavaScript,false,NOASSERTION,5201,58,2014-04-28,2023-07-17,0,0,0
+bitcoin-s/bitcoin-s,Other Node Implementations,wide,,2016-04-28,385,109,Scala,false,MIT,5157,46,2015-07-14,2026-12-31,388,7,293
+bitcoinbook/bitcoinbook,Websites and Docs,wide,,2013-08-11,25387,6140,HTML,false,NOASSERTION,4574,204,2013-07-17,2024-12-26,0,0,0
+Start9Labs/start-technologies,Servers and Infrastructure,wide,,2020-11-13,2013,213,Rust,false,MIT,4416,49,2020-11-23,2026-12-31,1527,25,203
+btcsuite/btcd,Other Node Implementations,wide,,2013-08-06,6732,2556,Go,false,ISC,4312,260,2013-05-08,2026-12-17,305,22,120
+luke-jr/bfgminer,Mining,wide,,2012-04-26,1952,824,C,false,NOASSERTION,4134,67,2012-01-16,2026-12-19,23,1,0
+bitcoinops/bitcoinops.github.io,Websites and Docs,deep,,2018-06-07,314,166,Markdown,false,MIT,4105,96,2018-06-07,2026-12-28,676,21,655
+btcsuite/btcwallet,Wallets and Signers,wide,,2013-08-15,1264,668,Go,false,ISC,3979,69,2013-08-21,2026-12-21,1985,9,458
+Coldcard/firmware,Wallets and Signers,wide,,2018-07-24,780,232,Python,false,NOASSERTION,3913,57,2018-07-24,2026-12-16,370,11,365
+getumbrel/umbrel,Servers and Infrastructure,wide,,2020-07-06,12790,839,TypeScript,false,NOASSERTION,3749,62,2020-03-02,2026-12-24,869,5,233
+libbitcoin/libbitcoin-node,Other Node Implementations,wide,,2014-11-06,123,60,C++,false,NOASSERTION,3573,17,2014-11-06,2026-12-31,920,8,623
+stratum-mining/stratum,Mining,wide,,2021-02-15,357,225,Rust,false,NOASSERTION,3525,69,2021-02-15,2026-12-30,631,26,992
+bitcoin/bips,Specifications,deep,,2013-11-19,11200,6115,Wikitext,false,,3499,521,2011-10-29,2026-12-28,448,101,267
+MetacoSA/NBitcoin,Libraries,wide,,2014-04-09,1935,882,C#,false,MIT,3423,149,2014-04-01,2026-12-31,169,26,81
+BitBoxSwiss/bitbox02-firmware,Wallets and Signers,wide,,2019-06-06,402,157,C,false,Apache-2.0,3209,42,2019-06-05,2026-12-23,680,16,497
+ACINQ/eclair,Lightning,wide,,2015-08-19,1351,293,Scala,false,Apache-2.0,2969,51,2015-08-19,2026-12-17,190,7,195
+bitcoin-core/guix.sigs,Release Attestations,deep,,2021-04-06,412,317,Rust,false,,2962,53,2021-04-06,2026-12-29,811,27,622
+sparrowwallet/sparrow,Wallets and Signers,wide,,2020-03-22,2240,364,Java,false,Apache-2.0,2800,36,2020-03-22,2026-12-28,659,11,270
+ElementsProject/libwally-core,Libraries,wide,,2017-06-23,315,162,C,false,NOASSERTION,2735,61,2016-03-15,2026-12-19,369,16,165
+wizardsardine/liana,Wallets and Signers,wide,,2022-07-20,470,136,Rust,false,BSD-3-Clause,2704,42,2022-07-20,2026-12-28,803,15,438
+bitcoinjs/bitcoinjs-lib,Libraries,wide,,2011-05-04,6011,2256,JavaScript,false,MIT,2596,118,2011-05-04,2026-10-24,11,3,15
+bitcoin-core/gitian.sigs,Release Attestations,deep,,2011-10-03,167,218,Python,true,,2436,83,2011-10-03,2021-11-04,0,0,0
+payjoin/rust-payjoin,Libraries,wide,,2022-07-05,168,132,Rust,false,,2291,55,2021-07-28,2026-12-28,879,34,795
+bitcoindevkit/bdk,Libraries,wide,,2020-01-22,1089,546,Rust,false,NOASSERTION,2079,116,2020-01-22,2026-12-02,135,33,200
+bitcoin-core/secp256k1,Core Libraries,deep,,2014-02-08,2534,1196,C,false,MIT,2000,131,2013-03-05,2026-12-13,184,26,117
+cryptoadvance/specter-desktop,Wallets and Signers,wide,,2019-08-30,856,264,Python,false,MIT,1817,119,2019-08-30,2026-12-28,125,19,6
+bitcoinknots/bitcoin,Core Derivatives,deep,bitcoin/bitcoin,2016-02-25,752,194,C++,false,MIT,1799,128,2011-08-09,2026-11-20,514,51,556
+kyuupichan/electrumx,Servers and Infrastructure,wide,,2016-10-08,751,735,Python,false,NOASSERTION,1759,149,2016-10-08,2022-12-30,0,0,0
+ElementsProject/elements,Sidechains and Layer 2,wide,bitcoin/bitcoin,2015-06-08,1172,427,C++,false,MIT,1745,72,2014-12-04,2026-10-20,118,9,224
+cculianu/Fulcrum,Servers and Infrastructure,wide,,2020-01-01,513,128,C++,false,NOASSERTION,1720,22,2019-04-22,2026-12-23,45,4,148
+ordinals/ord,Other,wide,,2021-12-12,3977,1474,Rust,false,CC0-1.0,1684,148,2021-12-12,2026-12-28,70,6,108
+bitcoin-dev-project/warnet,Servers and Infrastructure,wide,,2023-08-15,156,90,Python,false,MIT,1621,36,2023-08-15,2026-11-19,165,11,175
+bitcoin-core/bitcoincore.org,Websites and Docs,deep,,2016-01-09,787,539,HTML,false,MIT,1619,194,2016-01-04,2026-11-21,80,18,67
+rust-bitcoin/rust-miniscript,Libraries,wide,,2018-08-16,424,208,Rust,true,CC0-1.0,1578,84,2018-08-16,2026-10-20,168,28,138
+JoinMarket-Org/joinmarket-clientserver,Wallets and Signers,wide,,2016-11-22,822,199,Python,true,GPL-3.0,1536,66,2016-11-22,2026-11-04,4,1,18
+LedgerHQ/app-bitcoin,Wallets and Signers,wide,,2021-08-20,115,103,C,false,Apache-2.0,1531,31,2021-02-25,2026-12-03,395,9,112
+romanz/electrs,Servers and Infrastructure,wide,,2018-04-08,1426,596,Rust,false,MIT,1437,91,2018-04-08,2026-12-24,30,11,44
+cashubtc/nutshell,Sidechains and Layer 2,wide,,2022-09-11,510,197,Python,false,MIT,1423,67,2022-09-11,2026-12-16,497,33,87
+bitcoin-core/gui-qml,Bitcoin Core,deep,,2021-06-03,136,65,C++,false,,1399,20,2021-01-09,2026-12-15,759,9,120
+bitaxeorg/ESP-Miner,Mining,wide,,2022-11-17,1021,495,C,false,GPL-3.0,1381,88,2022-11-17,2026-12-31,305,38,436
+bitcoin-core/HWI,Core Tooling,deep,,2017-08-11,613,252,Python,false,MIT,1310,58,2017-08-11,2026-08-24,104,6,54
+getfloresta/Floresta,Other Node Implementations,wide,,2022-11-22,463,196,Rust,false,NOASSERTION,1266,76,2022-11-14,2026-12-18,636,46,294
+lightninglabs/neutrino,Lightning,wide,,2017-05-16,981,228,Go,false,MIT,1235,39,2017-05-16,2026-12-21,505,10,65
+bitcoin-core-review-club/website,Websites and Docs,deep,,2019-05-08,117,83,SCSS,false,,1205,58,2019-05-08,2026-04-09,2,2,81
+lightning/bolts,Lightning,wide,,2016-11-14,2257,545,Markdown,false,,1130,125,2016-11-14,2026-10-19,55,12,41
+utreexo/utreexod,Other Node Implementations,wide,btcsuite/btcd,2021-11-29,154,62,Go,false,ISC,1103,32,2019-01-17,2026-12-22,229,11,250
+Blockstream/esplora,Servers and Infrastructure,wide,,2018-11-10,1279,536,JavaScript,false,MIT,1059,39,2018-11-06,2026-12-08,80,7,55
+rust-bitcoin/rust-secp256k1,Libraries,wide,,2014-08-12,431,323,C,true,CC0-1.0,1041,81,2014-07-07,2026-10-20,11,7,129
+BitVM/BitVM,Sidechains and Layer 2,wide,,2023-10-24,514,185,Rust,false,MIT,906,58,2023-10-24,2026-01-26,2,1,130
+arkade-os/arkd,Sidechains and Layer 2,wide,,2023-10-28,172,75,Go,false,MIT,890,30,2023-10-30,2026-12-14,343,13,286
+petertodd/python-bitcoinlib,Libraries,wide,,2013-03-14,1941,642,Python,false,NOASSERTION,618,96,2011-04-06,2025-03-14,0,0,2
+bitcoin-core/libmultiprocess,Core Libraries,deep,,2019-06-26,64,59,C++,false,MIT,549,28,2019-06-25,2026-12-25,227,17,181
+bitcoin-inquisition/bitcoin,Core Derivatives,deep,bitcoin/bitcoin,2022-05-15,51,10,C++,false,MIT,425,58,2019-02-25,2026-07-22,63,20,324
+BlockstreamResearch/secp256k1-zkp,Libraries,wide,bitcoin-core/secp256k1,2015-06-09,443,237,C,false,MIT,411,27,2015-08-05,2026-11-19,80,7,7
+spesmilo/electrumx,Servers and Infrastructure,wide,kyuupichan/electrumx,2017-12-14,583,469,Python,false,MIT,405,42,2020-05-27,2026-12-30,167,5,73
+bitcoin-core/btcdeb,Core Tooling,deep,,2017-12-13,595,154,C,false,MIT,355,15,2017-12-13,2026-07-26,1,1,0
+OCEAN-xyz/datum_gateway,Mining,wide,,2024-10-17,150,96,C,false,NOASSERTION,306,19,2012-10-12,2026-11-02,78,8,161
+cashubtc/nuts,Sidechains and Layer 2,wide,,2023-01-27,251,96,,false,MIT,287,39,2023-01-27,2026-12-18,89,14,56
+bitcoin/libblkmaker,Mining,wide,,2015-03-10,224,243,C,true,MIT,229,6,2012-09-04,2018-02-17,0,0,0
+sipa/miniscript,Libraries,wide,,2019-08-12,170,49,C++,false,,197,15,2019-08-12,2023-02-16,0,0,0
+bitcoin-core/bitcoin-maintainer-tools,Core Tooling,deep,,2016-09-27,164,120,Python,false,MIT,166,22,2016-09-27,2026-12-09,8,5,10
+bitcoin-core/qa-assets,Core Tooling,deep,,2019-01-30,77,92,Rust,false,MIT,141,17,2018-12-30,2026-12-23,66,14,23
+bitcoin-core/minisketch,Core Libraries,deep,,2018-12-10,337,61,C++,false,MIT,104,13,2018-12-10,2026-10-30,3,2,6
+bitcoin-core/packaging,Core Tooling,deep,,2018-05-01,46,55,Makefile,false,,92,13,2017-10-02,2026-10-29,6,3,23
+bitcoin-core/asmap-data,Core Tooling,deep,,2023-02-01,24,28,Shell,false,MIT,55,7,2023-02-01,2026-12-04,34,7,10
+lightning/blips,Lightning,wide,,2021-10-26,173,59,,false,,44,13,2021-10-27,2026-05-14,1,1,8
+bitcoin-core/docs,Websites and Docs,deep,,2017-08-24,33,61,,true,MIT,39,15,2017-08-24,2022-01-06,0,0,0
+bitcoin-core/leveldb-subtree,Core Libraries,deep,google/leveldb,2017-04-13,63,43,C++,false,BSD-3-Clause,31,15,2019-11-06,2026-11-02,12,6,8
+bitcoin-core/ctaes,Core Libraries,deep,,2016-03-26,121,45,C,false,MIT,24,10,2016-03-26,2024-11-25,0,0,0
+bitcoin-inquisition/binana,Specifications,deep,,2023-12-19,27,13,Python,false,,22,8,2024-01-16,2026-04-28,4,3,7
+bitcoin-core/univalue-subtree,Core Libraries,deep,jgarzik/univalue,2015-12-02,13,26,C++,true,MIT,20,9,2017-09-24,2022-05-30,0,0,0
+bitcoin-core/bitcoin-detached-sigs,Release Attestations,deep,,2015-06-03,49,75,,false,,16,3,2026-09-14,2026-12-21,16,3,0
+bitcoin-core/meta,Websites and Docs,deep,,2024-05-03,14,9,,false,,8,3,2024-05-03,2025-05-12,0,0,2
+bitcoin-core/crc32c-subtree,Core Libraries,deep,google/crc32c,2019-11-07,3,12,C++,false,BSD-3-Clause,6,3,2019-11-07,2026-10-13,2,1,0
+bitcoin-core/bitcoin-devwiki,Websites and Docs,deep,,2017-01-15,89,48,,false,,1,1,2017-01-17,2017-01-17,0,0,0
+bitcoin-core/gui,Bitcoin Core,deep,bitcoin/bitcoin,2020-06-16,757,383,C++,false,MIT,,,,,,,
+bitcoin/libbase58,Libraries,wide,luke-jr/libbase58,2014-08-26,254,229,C,true,MIT,,,,,,,

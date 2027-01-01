@@ -1,0 +1,252 @@
+year,area,commits,lines
+2009,"Build, CI, and Release",10,456
+2009,"Consensus, Validation, and Storage",14,238
+2009,Docs,4,186
+2009,GUI,28,66080
+2009,Node Infrastructure and Utilities,4,110
+2009,Other,2,0
+2009,P2P and Networking,10,1328
+2009,"Wallet, Descriptors, and PSBT",8,476
+2010,"Build, CI, and Release",25,370
+2010,"Consensus, Validation, and Storage",62,23808
+2010,Cryptography,6,2308
+2010,Docs,20,635
+2010,GUI,38,58360
+2010,Node Infrastructure and Utilities,39,1912
+2010,P2P and Networking,15,478
+2010,"RPC, REST, and ZMQ",37,5094
+2010,Translations,11,10262
+2010,Vendored Libraries,6,3958
+2010,"Wallet, Descriptors, and PSBT",5,196
+2011,"Build, CI, and Release",125,4600
+2011,"Consensus, Validation, and Storage",84,13245
+2011,Cryptography,8,904
+2011,Docs,82,3957
+2011,GUI,274,30002
+2011,Mining,1,290
+2011,Node Infrastructure and Utilities,96,3254
+2011,Other,19,4350
+2011,P2P and Networking,57,2357
+2011,"RPC, REST, and ZMQ",66,2413
+2011,Tests and Fuzzing,16,1088
+2011,Translations,51,29147
+2011,Vendored Libraries,1,2
+2011,"Wallet, Descriptors, and PSBT",65,6051
+2012,"Build, CI, and Release",141,2689
+2012,"Consensus, Validation, and Storage",200,8970
+2012,Cryptography,16,1070
+2012,Docs,45,1124
+2012,GUI,258,12304
+2012,Mempool and Policy,1,35
+2012,Mining,8,500
+2012,Node Infrastructure and Utilities,138,5254
+2012,P2P and Networking,105,7044
+2012,"RPC, REST, and ZMQ",85,5464
+2012,Tests and Fuzzing,55,5631
+2012,Translations,22,96461
+2012,Vendored Libraries,14,4643
+2012,"Wallet, Descriptors, and PSBT",91,4890
+2013,"Build, CI, and Release",120,9540
+2013,"Consensus, Validation, and Storage",153,10823
+2013,Cryptography,12,1304
+2013,Docs,68,3174
+2013,GUI,211,18308
+2013,Mempool and Policy,1,92
+2013,Mining,16,1026
+2013,Node Infrastructure and Utilities,96,2380
+2013,Other,8,786
+2013,P2P and Networking,49,2132
+2013,"RPC, REST, and ZMQ",35,2264
+2013,Tests and Fuzzing,62,3228
+2013,Translations,16,49688
+2013,Vendored Libraries,13,53809
+2013,"Wallet, Descriptors, and PSBT",57,4077
+2014,"Build, CI, and Release",280,16191
+2014,"Consensus, Validation, and Storage",340,19412
+2014,Cryptography,40,4547
+2014,Docs,131,6382
+2014,GUI,247,17274
+2014,Mempool and Policy,17,2078
+2014,Mining,23,1581
+2014,Node Infrastructure and Utilities,129,7254
+2014,Other,1,172
+2014,P2P and Networking,94,4657
+2014,"RPC, REST, and ZMQ",100,5653
+2014,Tests and Fuzzing,180,15659
+2014,Translations,26,353950
+2014,Vendored Libraries,15,11945
+2014,"Wallet, Descriptors, and PSBT",121,5928
+2015,"Build, CI, and Release",199,6547
+2015,"Consensus, Validation, and Storage",222,6946
+2015,Cryptography,9,755
+2015,Docs,116,7143
+2015,GUI,130,4937
+2015,Mempool and Policy,34,1740
+2015,Mining,26,1506
+2015,Node Infrastructure and Utilities,110,3730
+2015,Other,1,20
+2015,P2P and Networking,109,4194
+2015,"RPC, REST, and ZMQ",67,4802
+2015,Tests and Fuzzing,249,20651
+2015,Translations,11,46173
+2015,Vendored Libraries,12,17455
+2015,"Wallet, Descriptors, and PSBT",79,2190
+2016,"Build, CI, and Release",210,7543
+2016,"Consensus, Validation, and Storage",257,7284
+2016,Cryptography,13,1317
+2016,Docs,133,10891
+2016,GUI,122,4623
+2016,Mempool and Policy,41,1047
+2016,Mining,26,1194
+2016,Node Infrastructure and Utilities,103,2441
+2016,Other,2,236
+2016,P2P and Networking,179,11222
+2016,"RPC, REST, and ZMQ",94,3013
+2016,Tests and Fuzzing,369,32122
+2016,Translations,6,7245
+2016,Vendored Libraries,10,7630
+2016,"Wallet, Descriptors, and PSBT",158,8248
+2017,"Build, CI, and Release",205,6630
+2017,"Consensus, Validation, and Storage",238,7332
+2017,Cryptography,51,3860
+2017,Docs,113,7821
+2017,GUI,134,4160
+2017,Mempool and Policy,61,2056
+2017,Mining,29,873
+2017,Node Infrastructure and Utilities,165,4699
+2017,P2P and Networking,180,8110
+2017,"RPC, REST, and ZMQ",120,3901
+2017,Tests and Fuzzing,590,39540
+2017,Translations,11,20763
+2017,Vendored Libraries,7,3590
+2017,"Wallet, Descriptors, and PSBT",327,14688
+2018,"Build, CI, and Release",253,15359
+2018,"Consensus, Validation, and Storage",120,4623
+2018,Cryptography,28,2082
+2018,Docs,172,10541
+2018,GUI,145,5247
+2018,Mempool and Policy,28,564
+2018,Mining,14,157
+2018,Node Infrastructure and Utilities,180,6104
+2018,Other,1,62
+2018,P2P and Networking,93,3236
+2018,"RPC, REST, and ZMQ",116,3975
+2018,Tests and Fuzzing,609,30093
+2018,Translations,7,76611
+2018,Vendored Libraries,4,174
+2018,"Wallet, Descriptors, and PSBT",307,16470
+2019,"Build, CI, and Release",376,16816
+2019,"Consensus, Validation, and Storage",173,8307
+2019,Cryptography,51,2131
+2019,Docs,224,11978
+2019,GUI,196,7869
+2019,Mempool and Policy,8,138
+2019,Mining,9,177
+2019,Node Infrastructure and Utilities,157,4786
+2019,Other,1,21
+2019,P2P and Networking,111,4415
+2019,"RPC, REST, and ZMQ",109,3445
+2019,Tests and Fuzzing,535,25477
+2019,Translations,4,910
+2019,Vendored Libraries,5,2757
+2019,"Wallet, Descriptors, and PSBT",416,24343
+2020,"Build, CI, and Release",484,14333
+2020,"Consensus, Validation, and Storage",197,5563
+2020,Cryptography,25,1038
+2020,Docs,157,8724
+2020,GUI,183,4865
+2020,Mempool and Policy,42,932
+2020,Mining,20,736
+2020,Node Infrastructure and Utilities,193,5637
+2020,Other,2,18
+2020,P2P and Networking,436,18023
+2020,"RPC, REST, and ZMQ",142,5700
+2020,Tests and Fuzzing,995,44423
+2020,Translations,4,9530
+2020,Vendored Libraries,9,25301
+2020,"Wallet, Descriptors, and PSBT",355,17391
+2021,"Build, CI, and Release",517,16330
+2021,"Consensus, Validation, and Storage",265,8638
+2021,Cryptography,24,771
+2021,Docs,214,9253
+2021,GUI,221,6092
+2021,Mempool and Policy,56,1797
+2021,Mining,11,154
+2021,Node Infrastructure and Utilities,153,5469
+2021,P2P and Networking,369,18076
+2021,"RPC, REST, and ZMQ",129,3825
+2021,Tests and Fuzzing,1033,45240
+2021,Translations,7,19500
+2021,Vendored Libraries,6,41057
+2021,"Wallet, Descriptors, and PSBT",294,25039
+2022,"Build, CI, and Release",390,5784
+2022,"Consensus, Validation, and Storage",261,9661
+2022,Cryptography,33,2118
+2022,Docs,174,7912
+2022,GUI,141,3976
+2022,Mempool and Policy,51,2889
+2022,Mining,13,267
+2022,Node Infrastructure and Utilities,175,4321
+2022,P2P and Networking,199,7650
+2022,"RPC, REST, and ZMQ",120,4072
+2022,Tests and Fuzzing,757,40644
+2022,Translations,10,16812
+2022,Vendored Libraries,20,6411
+2022,"Wallet, Descriptors, and PSBT",372,12480
+2023,"Build, CI, and Release",425,11337
+2023,"Consensus, Validation, and Storage",212,6025
+2023,Cryptography,39,1949
+2023,Docs,133,4608
+2023,GUI,50,1211
+2023,Mempool and Policy,82,2512
+2023,Mining,13,607
+2023,Node Infrastructure and Utilities,159,7928
+2023,P2P and Networking,220,7776
+2023,"RPC, REST, and ZMQ",63,1631
+2023,Tests and Fuzzing,773,35640
+2023,Translations,7,14275
+2023,Vendored Libraries,7,15834
+2023,"Wallet, Descriptors, and PSBT",197,7518
+2024,"Build, CI, and Release",479,21704
+2024,"Consensus, Validation, and Storage",234,10751
+2024,Cryptography,43,1506
+2024,Docs,193,10801
+2024,GUI,46,1029
+2024,Mempool and Policy,91,6167
+2024,Mining,33,575
+2024,Node Infrastructure and Utilities,172,9502
+2024,P2P and Networking,170,8673
+2024,"RPC, REST, and ZMQ",92,2975
+2024,Tests and Fuzzing,886,55384
+2024,Translations,8,26849
+2024,Vendored Libraries,17,20541
+2024,"Wallet, Descriptors, and PSBT",200,13331
+2025,"Build, CI, and Release",459,11297
+2025,"Consensus, Validation, and Storage",183,6058
+2025,Cryptography,31,1456
+2025,Docs,225,12311
+2025,GUI,35,1135
+2025,Mempool and Policy,135,6585
+2025,Mining,24,397
+2025,Node Infrastructure and Utilities,155,5165
+2025,P2P and Networking,134,4720
+2025,"RPC, REST, and ZMQ",73,3507
+2025,Tests and Fuzzing,819,37141
+2025,Translations,7,9237
+2025,Vendored Libraries,20,16264
+2025,"Wallet, Descriptors, and PSBT",216,7946
+2026,"Build, CI, and Release",435,12674
+2026,"Consensus, Validation, and Storage",200,6283
+2026,Cryptography,19,767
+2026,Docs,234,13052
+2026,GUI,64,1123
+2026,Mempool and Policy,69,2936
+2026,Mining,19,328
+2026,Node Infrastructure and Utilities,179,4065
+2026,Other,4,52
+2026,P2P and Networking,131,2883
+2026,"RPC, REST, and ZMQ",112,4960
+2026,Tests and Fuzzing,1190,51722
+2026,Translations,5,5270
+2026,Vendored Libraries,31,20687
+2026,"Wallet, Descriptors, and PSBT",234,10533

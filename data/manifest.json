@@ -1,0 +1,80 @@
+{
+ "all_repositories": {
+  "commits": 386677,
+  "contributors": 6372,
+  "in_the_registry": 98,
+  "with_commits_of_their_own": 96
+ },
+ "areas": [
+  "Translations",
+  "Vendored Libraries",
+  "Tests and Fuzzing",
+  "Docs",
+  "Build, CI, and Release",
+  "GUI",
+  "Wallet, Descriptors, and PSBT",
+  "Mempool and Policy",
+  "Mining",
+  "P2P and Networking",
+  "RPC, REST, and ZMQ",
+  "Cryptography",
+  "Consensus, Validation, and Storage",
+  "Node Infrastructure and Utilities",
+  "Other"
+ ],
+ "bips": {
+  "by_layer": {
+   "API/RPC": 4,
+   "Applications": 100,
+   "Consensus (hard fork)": 12,
+   "Consensus (soft fork)": 51,
+   "Peer Services": 31,
+   "Process and Informational": 22
+  },
+  "by_status": {
+   "Closed": 57,
+   "Complete": 22,
+   "Deployed": 84,
+   "Draft": 57
+  },
+  "by_type": {
+   "Informational": 32,
+   "Process": 5,
+   "Specification": 183
+  },
+  "total": 220
+ },
+ "bitcoin_core": {
+  "commits": 34662,
+  "contributors": 1230,
+  "first_commit": "2009-08-30",
+  "last_commit": "2026-12-29"
+ },
+ "delving": {
+  "accounts": 647,
+  "posts": 6970,
+  "topics": 790
+ },
+ "mailing_list": {
+  "first": "2011-06-12",
+  "last": "2026-12-31",
+  "messages": 24998
+ },
+ "partial_year": null,
+ "subjects": [
+  "Block Size and Hard Forks",
+  "SegWit",
+  "Taproot and Schnorr",
+  "Covenants and New Opcodes",
+  "Mempool Policy and Fees",
+  "Data Carrying and Spam",
+  "Post-Quantum",
+  "Lightning and Layer 2",
+  "Privacy",
+  "Wallets, Keys, and Signing",
+  "Mining",
+  "P2P Network",
+  "Soft Fork Process"
+ ],
+ "through": "2026-12-31"
+}

@@ -1,0 +1,372 @@
+source,subject,year,new_threads
+mailing_list,Block Size and Hard Forks,2013,6
+mailing_list,Block Size and Hard Forks,2014,1
+mailing_list,Block Size and Hard Forks,2015,117
+mailing_list,Block Size and Hard Forks,2016,17
+mailing_list,Block Size and Hard Forks,2017,38
+mailing_list,Block Size and Hard Forks,2019,3
+mailing_list,Block Size and Hard Forks,2021,6
+mailing_list,Block Size and Hard Forks,2023,1
+mailing_list,Block Size and Hard Forks,2024,1
+mailing_list,SegWit,2015,8
+mailing_list,SegWit,2016,19
+mailing_list,SegWit,2017,34
+mailing_list,SegWit,2018,7
+mailing_list,SegWit,2019,3
+mailing_list,SegWit,2020,1
+mailing_list,SegWit,2021,1
+mailing_list,SegWit,2023,2
+mailing_list,SegWit,2026,1
+mailing_list,Taproot and Schnorr,2017,1
+mailing_list,Taproot and Schnorr,2018,10
+mailing_list,Taproot and Schnorr,2019,11
+mailing_list,Taproot and Schnorr,2020,10
+mailing_list,Taproot and Schnorr,2021,46
+mailing_list,Taproot and Schnorr,2022,16
+mailing_list,Taproot and Schnorr,2023,15
+mailing_list,Taproot and Schnorr,2024,3
+mailing_list,Taproot and Schnorr,2025,9
+mailing_list,Taproot and Schnorr,2026,12
+mailing_list,Covenants and New Opcodes,2015,1
+mailing_list,Covenants and New Opcodes,2016,2
+mailing_list,Covenants and New Opcodes,2017,2
+mailing_list,Covenants and New Opcodes,2019,7
+mailing_list,Covenants and New Opcodes,2020,3
+mailing_list,Covenants and New Opcodes,2021,14
+mailing_list,Covenants and New Opcodes,2022,50
+mailing_list,Covenants and New Opcodes,2023,12
+mailing_list,Covenants and New Opcodes,2024,13
+mailing_list,Covenants and New Opcodes,2025,13
+mailing_list,Covenants and New Opcodes,2026,7
+mailing_list,Mempool Policy and Fees,2011,1
+mailing_list,Mempool Policy and Fees,2012,4
+mailing_list,Mempool Policy and Fees,2013,4
+mailing_list,Mempool Policy and Fees,2014,5
+mailing_list,Mempool Policy and Fees,2015,14
+mailing_list,Mempool Policy and Fees,2017,2
+mailing_list,Mempool Policy and Fees,2018,3
+mailing_list,Mempool Policy and Fees,2019,1
+mailing_list,Mempool Policy and Fees,2020,9
+mailing_list,Mempool Policy and Fees,2021,11
+mailing_list,Mempool Policy and Fees,2022,30
+mailing_list,Mempool Policy and Fees,2023,17
+mailing_list,Mempool Policy and Fees,2024,10
+mailing_list,Mempool Policy and Fees,2025,7
+mailing_list,Mempool Policy and Fees,2026,2
+mailing_list,Data Carrying and Spam,2011,1
+mailing_list,Data Carrying and Spam,2013,3
+mailing_list,Data Carrying and Spam,2014,6
+mailing_list,Data Carrying and Spam,2015,5
+mailing_list,Data Carrying and Spam,2016,2
+mailing_list,Data Carrying and Spam,2017,1
+mailing_list,Data Carrying and Spam,2018,6
+mailing_list,Data Carrying and Spam,2019,1
+mailing_list,Data Carrying and Spam,2020,2
+mailing_list,Data Carrying and Spam,2021,3
+mailing_list,Data Carrying and Spam,2022,3
+mailing_list,Data Carrying and Spam,2023,23
+mailing_list,Data Carrying and Spam,2025,4
+mailing_list,Post-Quantum,2018,1
+mailing_list,Post-Quantum,2021,2
+mailing_list,Post-Quantum,2022,1
+mailing_list,Post-Quantum,2023,1
+mailing_list,Post-Quantum,2024,5
+mailing_list,Post-Quantum,2025,21
+mailing_list,Post-Quantum,2026,68
+mailing_list,Lightning and Layer 2,2015,2
+mailing_list,Lightning and Layer 2,2016,4
+mailing_list,Lightning and Layer 2,2017,8
+mailing_list,Lightning and Layer 2,2018,6
+mailing_list,Lightning and Layer 2,2019,4
+mailing_list,Lightning and Layer 2,2020,6
+mailing_list,Lightning and Layer 2,2021,10
+mailing_list,Lightning and Layer 2,2022,9
+mailing_list,Lightning and Layer 2,2023,14
+mailing_list,Lightning and Layer 2,2024,3
+mailing_list,Lightning and Layer 2,2025,2
+mailing_list,Lightning and Layer 2,2026,2
+mailing_list,Privacy,2013,1
+mailing_list,Privacy,2014,8
+mailing_list,Privacy,2015,8
+mailing_list,Privacy,2016,6
+mailing_list,Privacy,2017,4
+mailing_list,Privacy,2018,6
+mailing_list,Privacy,2019,7
+mailing_list,Privacy,2020,15
+mailing_list,Privacy,2021,7
+mailing_list,Privacy,2022,17
+mailing_list,Privacy,2023,16
+mailing_list,Privacy,2024,4
+mailing_list,Privacy,2025,4
+mailing_list,Privacy,2026,6
+mailing_list,"Wallets, Keys, and Signing",2011,3
+mailing_list,"Wallets, Keys, and Signing",2012,3
+mailing_list,"Wallets, Keys, and Signing",2013,8
+mailing_list,"Wallets, Keys, and Signing",2014,13
+mailing_list,"Wallets, Keys, and Signing",2015,10
+mailing_list,"Wallets, Keys, and Signing",2016,6
+mailing_list,"Wallets, Keys, and Signing",2017,6
+mailing_list,"Wallets, Keys, and Signing",2018,10
+mailing_list,"Wallets, Keys, and Signing",2019,9
+mailing_list,"Wallets, Keys, and Signing",2020,15
+mailing_list,"Wallets, Keys, and Signing",2021,13
+mailing_list,"Wallets, Keys, and Signing",2022,14
+mailing_list,"Wallets, Keys, and Signing",2023,10
+mailing_list,"Wallets, Keys, and Signing",2024,6
+mailing_list,"Wallets, Keys, and Signing",2025,9
+mailing_list,"Wallets, Keys, and Signing",2026,17
+mailing_list,Mining,2011,3
+mailing_list,Mining,2012,2
+mailing_list,Mining,2013,9
+mailing_list,Mining,2014,13
+mailing_list,Mining,2015,29
+mailing_list,Mining,2016,7
+mailing_list,Mining,2017,23
+mailing_list,Mining,2018,9
+mailing_list,Mining,2019,3
+mailing_list,Mining,2020,3
+mailing_list,Mining,2021,15
+mailing_list,Mining,2022,5
+mailing_list,Mining,2023,3
+mailing_list,Mining,2024,6
+mailing_list,Mining,2025,6
+mailing_list,Mining,2026,4
+mailing_list,P2P Network,2011,4
+mailing_list,P2P Network,2012,10
+mailing_list,P2P Network,2013,15
+mailing_list,P2P Network,2014,8
+mailing_list,P2P Network,2015,12
+mailing_list,P2P Network,2016,4
+mailing_list,P2P Network,2017,1
+mailing_list,P2P Network,2018,1
+mailing_list,P2P Network,2019,4
+mailing_list,P2P Network,2020,3
+mailing_list,P2P Network,2021,5
+mailing_list,P2P Network,2022,11
+mailing_list,P2P Network,2023,5
+mailing_list,P2P Network,2025,3
+mailing_list,P2P Network,2026,4
+mailing_list,Soft Fork Process,2015,21
+mailing_list,Soft Fork Process,2016,9
+mailing_list,Soft Fork Process,2017,21
+mailing_list,Soft Fork Process,2018,6
+mailing_list,Soft Fork Process,2019,5
+mailing_list,Soft Fork Process,2020,5
+mailing_list,Soft Fork Process,2021,44
+mailing_list,Soft Fork Process,2022,24
+mailing_list,Soft Fork Process,2023,3
+mailing_list,Soft Fork Process,2024,6
+mailing_list,Soft Fork Process,2025,11
+mailing_list,Soft Fork Process,2026,6
+delving,Block Size and Hard Forks,2024,1
+delving,SegWit,2023,1
+delving,SegWit,2024,1
+delving,SegWit,2026,3
+delving,Taproot and Schnorr,2023,3
+delving,Taproot and Schnorr,2024,3
+delving,Taproot and Schnorr,2025,2
+delving,Taproot and Schnorr,2026,14
+delving,Covenants and New Opcodes,2023,8
+delving,Covenants and New Opcodes,2024,25
+delving,Covenants and New Opcodes,2025,27
+delving,Covenants and New Opcodes,2026,18
+delving,Mempool Policy and Fees,2023,8
+delving,Mempool Policy and Fees,2024,12
+delving,Mempool Policy and Fees,2025,9
+delving,Mempool Policy and Fees,2026,3
+delving,Data Carrying and Spam,2023,1
+delving,Data Carrying and Spam,2024,2
+delving,Data Carrying and Spam,2025,9
+delving,Data Carrying and Spam,2026,6
+delving,Post-Quantum,2023,1
+delving,Post-Quantum,2024,3
+delving,Post-Quantum,2025,10
+delving,Post-Quantum,2026,96
+delving,Lightning and Layer 2,2023,3
+delving,Lightning and Layer 2,2024,20
+delving,Lightning and Layer 2,2025,20
+delving,Lightning and Layer 2,2026,26
+delving,Privacy,2023,2
+delving,Privacy,2024,6
+delving,Privacy,2025,7
+delving,Privacy,2026,17
+delving,"Wallets, Keys, and Signing",2023,1
+delving,"Wallets, Keys, and Signing",2024,3
+delving,"Wallets, Keys, and Signing",2025,6
+delving,"Wallets, Keys, and Signing",2026,20
+delving,Mining,2023,2
+delving,Mining,2024,5
+delving,Mining,2025,14
+delving,Mining,2026,8
+delving,P2P Network,2023,3
+delving,P2P Network,2024,8
+delving,P2P Network,2025,10
+delving,P2P Network,2026,11
+delving,Soft Fork Process,2023,3
+delving,Soft Fork Process,2024,9
+delving,Soft Fork Process,2025,6
+delving,Soft Fork Process,2026,8
+github,Block Size and Hard Forks,2013,2
+github,Block Size and Hard Forks,2014,2
+github,Block Size and Hard Forks,2015,24
+github,Block Size and Hard Forks,2016,11
+github,Block Size and Hard Forks,2017,23
+github,Block Size and Hard Forks,2018,3
+github,Block Size and Hard Forks,2019,4
+github,Block Size and Hard Forks,2020,3
+github,Block Size and Hard Forks,2021,2
+github,Block Size and Hard Forks,2024,2
+github,Block Size and Hard Forks,2025,4
+github,SegWit,2015,4
+github,SegWit,2016,80
+github,SegWit,2017,55
+github,SegWit,2018,34
+github,SegWit,2019,13
+github,SegWit,2020,21
+github,SegWit,2021,18
+github,SegWit,2022,10
+github,SegWit,2023,10
+github,SegWit,2024,9
+github,SegWit,2025,5
+github,SegWit,2026,9
+github,Taproot and Schnorr,2019,1
+github,Taproot and Schnorr,2020,23
+github,Taproot and Schnorr,2021,55
+github,Taproot and Schnorr,2022,34
+github,Taproot and Schnorr,2023,15
+github,Taproot and Schnorr,2024,24
+github,Taproot and Schnorr,2025,39
+github,Taproot and Schnorr,2026,69
+github,Covenants and New Opcodes,2014,1
+github,Covenants and New Opcodes,2017,1
+github,Covenants and New Opcodes,2018,2
+github,Covenants and New Opcodes,2019,1
+github,Covenants and New Opcodes,2020,3
+github,Covenants and New Opcodes,2021,5
+github,Covenants and New Opcodes,2022,5
+github,Covenants and New Opcodes,2023,8
+github,Covenants and New Opcodes,2024,8
+github,Covenants and New Opcodes,2025,15
+github,Covenants and New Opcodes,2026,9
+github,Mempool Policy and Fees,2012,14
+github,Mempool Policy and Fees,2013,20
+github,Mempool Policy and Fees,2014,32
+github,Mempool Policy and Fees,2015,84
+github,Mempool Policy and Fees,2016,96
+github,Mempool Policy and Fees,2017,103
+github,Mempool Policy and Fees,2018,68
+github,Mempool Policy and Fees,2019,76
+github,Mempool Policy and Fees,2020,108
+github,Mempool Policy and Fees,2021,109
+github,Mempool Policy and Fees,2022,109
+github,Mempool Policy and Fees,2023,71
+github,Mempool Policy and Fees,2024,77
+github,Mempool Policy and Fees,2025,64
+github,Mempool Policy and Fees,2026,101
+github,Data Carrying and Spam,2011,2
+github,Data Carrying and Spam,2012,7
+github,Data Carrying and Spam,2013,6
+github,Data Carrying and Spam,2014,9
+github,Data Carrying and Spam,2015,11
+github,Data Carrying and Spam,2016,3
+github,Data Carrying and Spam,2017,10
+github,Data Carrying and Spam,2018,4
+github,Data Carrying and Spam,2019,4
+github,Data Carrying and Spam,2020,2
+github,Data Carrying and Spam,2021,9
+github,Data Carrying and Spam,2022,8
+github,Data Carrying and Spam,2023,13
+github,Data Carrying and Spam,2024,8
+github,Data Carrying and Spam,2025,28
+github,Data Carrying and Spam,2026,8
+github,Post-Quantum,2016,1
+github,Post-Quantum,2017,1
+github,Post-Quantum,2022,1
+github,Post-Quantum,2024,4
+github,Post-Quantum,2025,6
+github,Post-Quantum,2026,60
+github,Lightning and Layer 2,2014,1
+github,Lightning and Layer 2,2016,1
+github,Lightning and Layer 2,2018,1
+github,Lightning and Layer 2,2020,1
+github,Lightning and Layer 2,2022,1
+github,Lightning and Layer 2,2023,1
+github,Lightning and Layer 2,2024,1
+github,Lightning and Layer 2,2025,1
+github,Lightning and Layer 2,2026,2
+github,Privacy,2012,1
+github,Privacy,2013,2
+github,Privacy,2014,1
+github,Privacy,2015,11
+github,Privacy,2016,8
+github,Privacy,2017,5
+github,Privacy,2018,12
+github,Privacy,2019,5
+github,Privacy,2020,11
+github,Privacy,2021,4
+github,Privacy,2022,8
+github,Privacy,2023,17
+github,Privacy,2024,8
+github,Privacy,2025,18
+github,Privacy,2026,35
+github,"Wallets, Keys, and Signing",2011,6
+github,"Wallets, Keys, and Signing",2012,5
+github,"Wallets, Keys, and Signing",2013,12
+github,"Wallets, Keys, and Signing",2014,36
+github,"Wallets, Keys, and Signing",2015,20
+github,"Wallets, Keys, and Signing",2016,30
+github,"Wallets, Keys, and Signing",2017,29
+github,"Wallets, Keys, and Signing",2018,74
+github,"Wallets, Keys, and Signing",2019,93
+github,"Wallets, Keys, and Signing",2020,85
+github,"Wallets, Keys, and Signing",2021,133
+github,"Wallets, Keys, and Signing",2022,129
+github,"Wallets, Keys, and Signing",2023,100
+github,"Wallets, Keys, and Signing",2024,70
+github,"Wallets, Keys, and Signing",2025,109
+github,"Wallets, Keys, and Signing",2026,201
+github,Mining,2011,11
+github,Mining,2012,20
+github,Mining,2013,24
+github,Mining,2014,22
+github,Mining,2015,43
+github,Mining,2016,37
+github,Mining,2017,44
+github,Mining,2018,29
+github,Mining,2019,16
+github,Mining,2020,17
+github,Mining,2021,15
+github,Mining,2022,15
+github,Mining,2023,18
+github,Mining,2024,39
+github,Mining,2025,51
+github,Mining,2026,59
+github,P2P Network,2011,9
+github,P2P Network,2012,42
+github,P2P Network,2013,16
+github,P2P Network,2014,32
+github,P2P Network,2015,45
+github,P2P Network,2016,98
+github,P2P Network,2017,51
+github,P2P Network,2018,42
+github,P2P Network,2019,68
+github,P2P Network,2020,118
+github,P2P Network,2021,127
+github,P2P Network,2022,102
+github,P2P Network,2023,101
+github,P2P Network,2024,67
+github,P2P Network,2025,84
+github,P2P Network,2026,135
+github,Soft Fork Process,2014,1
+github,Soft Fork Process,2015,11
+github,Soft Fork Process,2016,39
+github,Soft Fork Process,2017,29
+github,Soft Fork Process,2018,8
+github,Soft Fork Process,2019,12
+github,Soft Fork Process,2020,12
+github,Soft Fork Process,2021,43
+github,Soft Fork Process,2022,9
+github,Soft Fork Process,2023,3
+github,Soft Fork Process,2024,10
+github,Soft Fork Process,2025,10
+github,Soft Fork Process,2026,38

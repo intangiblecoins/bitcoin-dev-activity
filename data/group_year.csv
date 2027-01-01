@@ -1,0 +1,217 @@
+group,year,commits,contributors,repos
+Bitcoin Core,2009,80,2,1
+Bitcoin Core,2010,264,6,1
+Bitcoin Core,2011,945,85,1
+Bitcoin Core,2012,1179,58,1
+Bitcoin Core,2013,917,80,1
+Bitcoin Core,2014,1744,157,1
+Bitcoin Core,2015,1374,122,1
+Bitcoin Core,2016,1727,136,1
+Bitcoin Core,2017,2231,155,1
+Bitcoin Core,2018,2077,190,1
+Bitcoin Core,2019,2375,163,1
+Bitcoin Core,2020,3248,163,1
+Bitcoin Core,2021,3432,165,2
+Bitcoin Core,2022,2875,139,2
+Bitcoin Core,2023,2556,98,2
+Bitcoin Core,2024,2716,109,2
+Bitcoin Core,2025,2636,136,2
+Bitcoin Core,2026,3685,163,2
+Core Derivatives,2011,1,1,1
+Core Derivatives,2012,1,1,1
+Core Derivatives,2015,3,3,1
+Core Derivatives,2016,41,5,1
+Core Derivatives,2017,32,7,1
+Core Derivatives,2018,33,7,1
+Core Derivatives,2019,43,6,2
+Core Derivatives,2020,76,12,2
+Core Derivatives,2021,83,11,2
+Core Derivatives,2022,102,13,2
+Core Derivatives,2023,172,16,2
+Core Derivatives,2024,180,28,2
+Core Derivatives,2025,880,83,2
+Core Derivatives,2026,577,58,2
+Core Libraries,2013,109,5,1
+Core Libraries,2014,190,17,1
+Core Libraries,2015,169,22,1
+Core Libraries,2016,57,17,2
+Core Libraries,2017,40,21,3
+Core Libraries,2018,63,19,4
+Core Libraries,2019,132,32,6
+Core Libraries,2020,210,26,7
+Core Libraries,2021,293,25,4
+Core Libraries,2022,224,20,6
+Core Libraries,2023,323,16,3
+Core Libraries,2024,184,25,6
+Core Libraries,2025,312,28,4
+Core Libraries,2026,428,42,5
+Core Tooling,2016,16,2,1
+Core Tooling,2017,52,6,4
+Core Tooling,2018,386,18,5
+Core Tooling,2019,331,24,4
+Core Tooling,2020,290,20,5
+Core Tooling,2021,375,25,5
+Core Tooling,2022,146,24,5
+Core Tooling,2023,109,23,6
+Core Tooling,2024,75,22,6
+Core Tooling,2025,120,19,5
+Core Tooling,2026,219,31,6
+Libraries,2011,314,8,3
+Libraries,2012,576,12,3
+Libraries,2013,886,27,3
+Libraries,2014,2502,86,6
+Libraries,2015,1468,76,7
+Libraries,2016,1599,72,8
+Libraries,2017,621,73,8
+Libraries,2018,1374,102,9
+Libraries,2019,1800,109,10
+Libraries,2020,1719,116,11
+Libraries,2021,1445,101,12
+Libraries,2022,2606,132,12
+Libraries,2023,2652,110,12
+Libraries,2024,2801,147,11
+Libraries,2025,3455,198,11
+Libraries,2026,4489,198,10
+Lightning,2015,562,9,3
+Lightning,2016,2026,30,4
+Lightning,2017,4377,105,6
+Lightning,2018,6421,235,6
+Lightning,2019,5068,165,7
+Lightning,2020,5213,135,7
+Lightning,2021,5260,177,8
+Lightning,2022,7256,236,9
+Lightning,2023,7395,229,9
+Lightning,2024,6431,209,9
+Lightning,2025,7087,152,9
+Lightning,2026,7337,197,9
+Mining,2011,964,15,1
+Mining,2012,2896,30,4
+Mining,2013,3967,58,3
+Mining,2014,2651,51,4
+Mining,2015,444,17,3
+Mining,2016,213,10,3
+Mining,2017,80,9,4
+Mining,2018,108,12,3
+Mining,2020,7,1,1
+Mining,2021,86,5,2
+Mining,2022,403,15,2
+Mining,2023,1081,28,2
+Mining,2024,1039,67,3
+Mining,2025,1589,62,3
+Mining,2026,1037,72,4
+Other,2014,893,10,1
+Other,2015,367,3,1
+Other,2016,1598,26,1
+Other,2017,1528,44,1
+Other,2018,2153,85,1
+Other,2019,2055,99,1
+Other,2020,2506,36,1
+Other,2021,1734,31,2
+Other,2022,1379,26,2
+Other,2023,1084,73,2
+Other,2024,875,89,2
+Other,2025,342,43,2
+Other,2026,2242,29,2
+Other Node Implementations,2011,348,4,1
+Other Node Implementations,2012,310,2,1
+Other Node Implementations,2013,1403,22,2
+Other Node Implementations,2014,1964,44,4
+Other Node Implementations,2015,2046,40,5
+Other Node Implementations,2016,5014,50,5
+Other Node Implementations,2017,2305,57,5
+Other Node Implementations,2018,817,67,5
+Other Node Implementations,2019,1006,50,6
+Other Node Implementations,2020,995,51,5
+Other Node Implementations,2021,2116,51,6
+Other Node Implementations,2022,2271,46,7
+Other Node Implementations,2023,1060,51,7
+Other Node Implementations,2024,2134,76,6
+Other Node Implementations,2025,2076,66,6
+Other Node Implementations,2026,3910,87,6
+Release Attestations,2011,9,4,1
+Release Attestations,2012,147,7,1
+Release Attestations,2013,67,11,1
+Release Attestations,2014,82,13,1
+Release Attestations,2015,325,23,1
+Release Attestations,2016,278,23,1
+Release Attestations,2017,261,20,1
+Release Attestations,2018,416,28,1
+Release Attestations,2019,293,22,1
+Release Attestations,2020,280,34,1
+Release Attestations,2021,408,37,2
+Release Attestations,2022,441,31,1
+Release Attestations,2023,486,30,1
+Release Attestations,2024,472,24,1
+Release Attestations,2025,622,29,1
+Release Attestations,2026,827,27,2
+Servers and Infrastructure,2016,459,8,1
+Servers and Infrastructure,2017,602,45,2
+Servers and Infrastructure,2018,3400,131,5
+Servers and Infrastructure,2019,4552,148,7
+Servers and Infrastructure,2020,5405,164,10
+Servers and Infrastructure,2021,5649,212,10
+Servers and Infrastructure,2022,4530,180,10
+Servers and Infrastructure,2023,4052,155,10
+Servers and Infrastructure,2024,5225,113,10
+Servers and Infrastructure,2025,2147,127,10
+Servers and Infrastructure,2026,4696,150,10
+Sidechains and Layer 2,2014,1,1,1
+Sidechains and Layer 2,2016,16,3,1
+Sidechains and Layer 2,2017,1381,17,1
+Sidechains and Layer 2,2018,1134,40,2
+Sidechains and Layer 2,2019,1135,47,2
+Sidechains and Layer 2,2020,589,44,2
+Sidechains and Layer 2,2021,1124,37,3
+Sidechains and Layer 2,2022,2350,85,4
+Sidechains and Layer 2,2023,4233,110,7
+Sidechains and Layer 2,2024,4239,137,7
+Sidechains and Layer 2,2025,2875,130,7
+Sidechains and Layer 2,2026,3272,121,7
+Specifications,2011,18,2,1
+Specifications,2012,31,4,1
+Specifications,2013,43,6,1
+Specifications,2014,147,60,1
+Specifications,2015,293,56,1
+Specifications,2016,431,62,1
+Specifications,2017,206,51,1
+Specifications,2018,133,55,1
+Specifications,2019,445,64,1
+Specifications,2020,262,64,1
+Specifications,2021,238,57,1
+Specifications,2022,118,40,1
+Specifications,2023,126,44,1
+Specifications,2024,304,71,2
+Specifications,2025,274,92,2
+Specifications,2026,452,102,2
+Wallets and Signers,2011,226,3,1
+Wallets and Signers,2012,1247,17,2
+Wallets and Signers,2013,1531,56,3
+Wallets and Signers,2014,1850,68,3
+Wallets and Signers,2015,1999,79,3
+Wallets and Signers,2016,2406,69,4
+Wallets and Signers,2017,3583,108,5
+Wallets and Signers,2018,7600,176,7
+Wallets and Signers,2019,9013,231,9
+Wallets and Signers,2020,11409,200,10
+Wallets and Signers,2021,10524,220,11
+Wallets and Signers,2022,9417,195,12
+Wallets and Signers,2023,9023,174,12
+Wallets and Signers,2024,7723,171,12
+Wallets and Signers,2025,7039,144,12
+Wallets and Signers,2026,10261,203,12
+Websites and Docs,2011,73,7,1
+Websites and Docs,2012,102,12,1
+Websites and Docs,2013,651,35,2
+Websites and Docs,2014,1976,115,2
+Websites and Docs,2015,639,82,2
+Websites and Docs,2016,1100,125,3
+Websites and Docs,2017,2044,189,5
+Websites and Docs,2018,1296,138,5
+Websites and Docs,2019,1163,94,6
+Websites and Docs,2020,1009,98,6
+Websites and Docs,2021,1066,101,6
+Websites and Docs,2022,724,77,6
+Websites and Docs,2023,2034,60,5
+Websites and Docs,2024,995,59,6
+Websites and Docs,2025,901,61,5
+Websites and Docs,2026,1078,60,4
